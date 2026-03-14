@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JAVA SCRIPT AND ITS PROPERTIES</title>
+    </head>
+    <body>
+        <h2>JavaScript Objects and Its Properties</h2>
+        <p>There are two different ways to access the properties of an object</p>
+        <p>We can use dot notation or bracket notation</p>
+        <p>.property or ["property"]</p>
+        <p id="demo"></p>
+        <script>
+            var person = {
+                firstname: "Awais Ahmad",
+                age : 20,
+                eyeColor : "black",
+                percentage : 90,
+            };
+        document.getElementById("demo").innerHTML = person.firstname + " is " + person["age"] +
+        " years old and his eye color is " + person.eyeColor + " and his percentage is " + person["percentage"];
+        </script>
+    </body>
+</html>
